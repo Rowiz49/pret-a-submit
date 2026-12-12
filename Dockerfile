@@ -76,5 +76,5 @@ exec gunicorn app.wsgi:application \\\n\
   --log-level info\n' \
 > /entrypoint.sh && chmod +x /entrypoint.sh
 
-EXPOSE 8000
+EXPOSE 8965
 CMD ["/entrypoint.sh"]
